@@ -1,0 +1,8 @@
+# local ignores - voxel-db-craft
+dist/
+.idea/
+*.swo
+coverage/
+*.log
+bin/
+*.test
